@@ -5,7 +5,7 @@
 export const terminalConfig = {
     // Personal information
     name: "xerafun",
-    email: "1138006034@qq.com",
+    email: "hi@xerafun.com",
     github: "xerafun",
     parentSite: {
         name: "XeraFun",
