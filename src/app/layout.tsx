@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "X-Terminal | XeraFun Web Terminal",
     description:
       "Interactive web terminal and developer portal of XeraFun (xerafun.com).",
-    creator: "@XERA_AI",
+    creator: "@xerafun",
     images: ["/apple-touch-icon.png"],
   },
   icons: {

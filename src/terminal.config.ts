@@ -34,7 +34,7 @@ export const terminalConfig = {
     social: [
         {
             name: "𝕏 (Twitter)",
-            url: "https://x.com/XERA_AI"
+            url: "https://x.com/xerafun"
         },
         // {
         //     name: "GitHub",
