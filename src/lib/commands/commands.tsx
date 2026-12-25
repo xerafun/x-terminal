@@ -39,7 +39,7 @@ export const about = async (): Promise<string> => {
 Hi, I am ${terminalConfig.name}
 Full-Stack Engineer & Creator of XeraFun
 
-This is X-Terminal (https://terminal.xerafun.com), a web terminal sub-project of XeraFun (https://xerafun.com).
+This is Terminal.XeraFun (https://terminal.xerafun.com), a web terminal sub-project of XeraFun (https://xerafun.com).
 Email: ${terminalConfig.email}
 
 Welcome to my terminal website!

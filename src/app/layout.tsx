@@ -20,12 +20,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://terminal.xerafun.com"),
   title: {
-    default: "X-Terminal | XeraFun Web Terminal",
-    template: "%s | XeraFun Terminal",
+    default: "Terminal.XeraFun",
+    template: "%s | Terminal.XeraFun",
   },
   description:
     "Interactive web terminal and developer portal of XeraFun (xerafun.com). Explore projects, tools, and commands in a Unix-like shell.",
   keywords: [
+    "Terminal.XeraFun",
     "XeraFun",
     "xerafun.com",
     "terminal.xerafun.com",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
   authors: [{ name: terminalConfig.name, url: "https://xerafun.com" }],
   creator: terminalConfig.name,
   publisher: "XeraFun",
-  applicationName: "X-Terminal",
+  applicationName: "Terminal.XeraFun",
   alternates: {
     canonical: "https://terminal.xerafun.com",
   },
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://terminal.xerafun.com",
     siteName: "XeraFun",
-    title: "X-Terminal | XeraFun Web Terminal",
+    title: "Terminal.XeraFun",
     description:
       "Interactive web terminal and developer portal of XeraFun (xerafun.com).",
     images: [
@@ -55,13 +56,13 @@ export const metadata: Metadata = {
         url: "/apple-touch-icon.png",
         width: 180,
         height: 180,
-        alt: "X-Terminal Logo",
+        alt: "Terminal.XeraFun Logo",
       },
     ],
   },
   twitter: {
     card: "summary",
-    title: "X-Terminal | XeraFun Web Terminal",
+    title: "Terminal.XeraFun",
     description:
       "Interactive web terminal and developer portal of XeraFun (xerafun.com).",
     creator: "@xerafun",
@@ -92,7 +93,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://terminal.xerafun.com/#website",
       "url": "https://terminal.xerafun.com",
-      "name": "X-Terminal",
+      "name": "Terminal.XeraFun",
       "description": "Interactive Web Terminal of XeraFun",
       "inLanguage": "en",
       "isPartOf": {
@@ -105,7 +106,7 @@ const jsonLd = {
     {
       "@type": "WebApplication",
       "@id": "https://terminal.xerafun.com/#webapp",
-      "name": "X-Terminal",
+      "name": "Terminal.XeraFun",
       "url": "https://terminal.xerafun.com",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Any",

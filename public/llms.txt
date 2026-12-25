@@ -1,4 +1,4 @@
-# X-Terminal
+# Terminal.XeraFun
 
 > Interactive Web Terminal of XeraFun (xerafun.com), hosted at https://terminal.xerafun.com.
 
@@ -12,7 +12,7 @@
 ## Ecosystem
 
 - [XeraFun](https://xerafun.com): Main digital portal.
-- [X-Terminal](https://terminal.xerafun.com): Web terminal portfolio.
+- [Terminal.XeraFun](https://terminal.xerafun.com): Web terminal portfolio.
 - [Blog](https://xerafun.github.io): Tech blog.
 - [X-Texas-Holdem](https://x-texas-holdem.pages.dev): Web game.
 

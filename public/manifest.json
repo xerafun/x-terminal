@@ -1,6 +1,6 @@
 {
-    "name": "X-Terminal | XeraFun",
-    "short_name": "X-Terminal",
+    "name": "Terminal.XeraFun",
+    "short_name": "Terminal.XeraFun",
     "description": "Interactive Web Terminal of XeraFun (terminal.xerafun.com)",
     "start_url": "https://terminal.xerafun.com/",
     "scope": "/",

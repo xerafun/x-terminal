@@ -13,16 +13,16 @@ export default function Home() {
             {/* Semantic context for search engines and accessibility */}
             <div className="sr-only">
                 <header>
-                    <h1>X-Terminal | XeraFun Web Terminal</h1>
+                    <h1>Terminal.XeraFun</h1>
                     <p>
-                        X-Terminal (<a href="https://terminal.xerafun.com">terminal.xerafun.com</a>) is an interactive developer terminal sub-site of <a href="https://xerafun.com">XeraFun</a>.
+                        Terminal.XeraFun (<a href="https://terminal.xerafun.com">terminal.xerafun.com</a>) is an interactive developer terminal sub-site of <a href="https://xerafun.com">XeraFun</a>.
                     </p>
                 </header>
 
                 <nav aria-label="Ecosystem Sites">
                     <ul>
                         <li><a href="https://xerafun.com">XeraFun (Main Site)</a></li>
-                        <li><a href="https://terminal.xerafun.com">X-Terminal</a></li>
+                        <li><a href="https://terminal.xerafun.com">Terminal.XeraFun</a></li>
                         <li><a href="https://xerafun.github.io">Blog</a></li>
                         <li><a href="https://x-texas-holdem.pages.dev">X-Texas-Holdem</a></li>
                         <li><a href="https://github.com/xerafun/x-terminal">GitHub</a></li>

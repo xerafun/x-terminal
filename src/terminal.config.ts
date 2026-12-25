@@ -14,9 +14,6 @@ export const terminalConfig = {
     url: "https://terminal.xerafun.com",
     sites: [
         {
-            name: "xerafun(main)",
-            url: "https://xerafun.com"
-        }, {
             name: "blog",
             url: "https://xerafun.github.io"
         }, {
@@ -33,13 +30,13 @@ export const terminalConfig = {
     // Social links
     social: [
         {
+            name: "GitHub",
+            url: "https://github.com/xerafun"
+        },
+        {
             name: "𝕏 (Twitter)",
             url: "https://x.com/xerafun"
-        },
-        // {
-        //     name: "GitHub",
-        //     url: "https://github.com/xerafun"
-        // }
+        }
     ],
 
     repo: {
@@ -47,6 +44,6 @@ export const terminalConfig = {
     },
 
     // Site title
-    title: "X-Terminal | XeraFun Web Terminal",
+    title: "Terminal.XeraFun",
 } as const;
 export type TerminalConfig = typeof terminalConfig;
